@@ -1,0 +1,62 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f4f6f8;
+}
+
+.grid-pane {
+    -fx-padding: 20;
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+    -fx-background-color: #FFF8DE;
+    -fx-background-radius: 12;
+}
+
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2c3e50;
+}
+
+#judul {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3f51b5;
+}
+
+.text-field,
+.password-field {
+    -fx-padding: 8;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-background-color: #FFF8DE;
+    -fx-border-color: #AAC4F5;
+    -fx-pref-width: 250px;
+}
+
+.combo-box {
+    -fx-background-radius: 8;
+    -fx-background-color: #FFF8DE;
+    -fx-border-color: #AAC4F5;
+}
+
+.radio-button,
+.check-box {
+    -fx-font-size: 13px;
+    -fx-text-fill: black;
+}
+
+.hbox {
+    -fx-spacing: 10;
+}
+
+.button {
+    -fx-background-color: #8CA9FF;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 15 8 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0.3, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #AAC4F5;
+}
